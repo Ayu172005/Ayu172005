@@ -67,7 +67,7 @@ My work lies at the intersection of **financial analysis, business strategy and 
 * **Economics Coordinator - Arthashastra**
   → Led events with 100–150+ participants
 
-* **Public Engagement & Events Host **
+* **Public Engagement & Events Host**
   → Anchored industry-level sessions
 
 ---
